@@ -1,0 +1,886 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maasai Mara Boys High School | Online Learning Portal</title>
+  <meta name="description" content="Maasai Mara Boys High School e-learning portal — access courses, submit assignments, track progress and connect with teachers from anywhere in the Mara.">
+  <meta name="keywords" content="Maasai Mara Boys High School, e-learning, Kenya secondary school, student portal, LMS, online learning">
+  <meta name="author" content="Maasai Mara Boys High School">
+
+  <!-- Open Graph / SEO -->
+  <meta property="og:title" content="Maasai Mara Boys High School | Online Learning Portal">
+  <meta property="og:description" content="Excellence on the plains of the Mara — courses, assignments and progress tracking in one place.">
+  <meta property="og:type" content="website">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Fonts: display face for personality, body face for readability -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Skip link for keyboard/screen-reader users -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ============ HEADER / STICKY NAVIGATION ============ -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand" aria-label="Maasai Mara Boys High School home">
+        <svg class="brand-logo" width="44" height="44" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Maasai Mara Boys High School crest">
+          <defs>
+            <linearGradient id="logoGrad-nav" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#163A5F"/>
+              <stop offset="100%" stop-color="#1F7A4D"/>
+            </linearGradient>
+          </defs>
+          <circle cx="60" cy="60" r="56" fill="url(#logoGrad-nav)" stroke="#E8A93B" stroke-width="4"/>
+          <path d="M60 26 L74 50 H46 Z" fill="#E8A93B"/>
+          <rect x="30" y="55" width="60" height="8" fill="#FBF8F1"/>
+          <rect x="30" y="67" width="60" height="8" fill="#FBF8F1" opacity="0.85"/>
+          <path d="M35 82 Q60 96 85 82" stroke="#E8A93B" stroke-width="4" fill="none" stroke-linecap="round"/>
+          <text x="60" y="108" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#FBF8F1" font-weight="bold">MMBHS</text>
+        </svg>
+        <span class="brand-text">
+          <strong>Maasai Mara</strong>
+          <em>Boys High School</em>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#subjects">Subjects</a></li>
+          <li><a href="#lms">Learning Portal</a></li>
+          <li><a href="#teachers">Teachers</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#announcements">Announcements</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-ghost" id="login-btn">Student Login</button>
+        <button type="button" class="btn btn-gradient" id="apply-btn">Apply Now</button>
+        <button type="button" class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile navigation drawer -->
+    <div class="mobile-menu" id="mobile-menu">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#subjects">Subjects</a></li>
+        <li><a href="#lms">Learning Portal</a></li>
+        <li><a href="#assignments">Assignments</a></li>
+        <li><a href="#dashboard">Dashboard</a></li>
+        <li><a href="#teachers">Teachers</a></li>
+        <li><a href="#stats">School Stats</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#announcements">Announcements</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="mobile-actions">
+        <button type="button" class="btn btn-ghost" id="login-btn-mobile">Student Login</button>
+        <button type="button" class="btn btn-gradient" id="apply-btn-mobile">Apply Now</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Learning that travels with you across the Mara</p>
+          <h1>Discipline, Discovery and Digital Learning at Maasai Mara Boys.</h1>
+          <p class="hero-lead">
+            One portal for courses, assignments, grades and teacher support — built for boarders,
+            day scholars, and everyone in between. Log in from the dormitory, the library, or home.
+          </p>
+          <div class="hero-cta">
+            <button type="button" class="btn btn-gradient btn-lg" id="hero-portal-btn">Enter Learning Portal</button>
+            <button type="button" class="btn btn-outline btn-lg" id="hero-tour-btn">Take a Tour</button>
+          </div>
+          <ul class="hero-quickstats" aria-label="Quick school statistics">
+            <li><strong>1,240+</strong><span>Students</span></li>
+            <li><strong>68</strong><span>Teaching Staff</span></li>
+            <li><strong>96%</strong><span>KCSE Mean Pass</span></li>
+          </ul>
+        </div>
+        <div class="hero-visual reveal">
+          <svg viewBox="0 0 600 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of students studying online with the Mara savanna behind them">
+            <defs>
+              <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#163A5F"/>
+                <stop offset="100%" stop-color="#2C6E9B"/>
+              </linearGradient>
+            </defs>
+            <rect width="600" height="480" rx="24" fill="url(#skyGrad)"/>
+            <circle cx="500" cy="80" r="46" fill="#E8A93B" opacity="0.9"/>
+            <path d="M0 340 Q150 300 300 340 T600 330 V480 H0 Z" fill="#1F7A4D"/>
+            <path d="M0 380 Q150 350 300 380 T600 370 V480 H0 Z" fill="#155C3B"/>
+            <g stroke="#0F3D28" stroke-width="6" stroke-linecap="round">
+              <path d="M120 400 L120 340"/>
+              <path d="M120 360 L95 340"/>
+              <path d="M120 350 L150 330"/>
+              <path d="M430 410 L430 350"/>
+              <path d="M430 370 L405 350"/>
+              <path d="M430 360 L460 335"/>
+            </g>
+            <rect x="210" y="230" width="180" height="130" rx="12" fill="#FBF8F1"/>
+            <rect x="222" y="242" width="156" height="86" rx="6" fill="#163A5F"/>
+            <rect x="234" y="252" width="60" height="8" rx="4" fill="#E8A93B"/>
+            <rect x="234" y="266" width="100" height="6" rx="3" fill="#FBF8F1" opacity="0.8"/>
+            <rect x="234" y="278" width="80" height="6" rx="3" fill="#FBF8F1" opacity="0.6"/>
+            <rect x="270" y="360" width="60" height="10" rx="4" fill="#0F3D28"/>
+            <circle cx="220" cy="200" r="22" fill="#E8A93B"/>
+            <rect x="200" y="222" width="40" height="55" rx="10" fill="#FBF8F1"/>
+            <circle cx="380" cy="200" r="22" fill="#E8A93B"/>
+            <rect x="360" y="222" width="40" height="55" rx="10" fill="#FBF8F1"/>
+            <circle cx="300" cy="180" r="24" fill="#F4C868"/>
+            <rect x="278" y="204" width="44" height="60" rx="10" fill="#1F7A4D"/>
+          </svg>
+        </div>
+      </div>
+      <div class="shuka-band" aria-hidden="true"></div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about" id="about">
+      <div class="container about-inner">
+        <div class="about-media reveal">
+          <svg width="220" height="220" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="School crest of Maasai Mara Boys High School">
+            <defs>
+              <linearGradient id="logoGrad-about" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#163A5F"/>
+                <stop offset="100%" stop-color="#1F7A4D"/>
+              </linearGradient>
+            </defs>
+            <circle cx="60" cy="60" r="56" fill="url(#logoGrad-about)" stroke="#E8A93B" stroke-width="4"/>
+            <path d="M60 26 L74 50 H46 Z" fill="#E8A93B"/>
+            <rect x="30" y="55" width="60" height="8" fill="#FBF8F1"/>
+            <rect x="30" y="67" width="60" height="8" fill="#FBF8F1" opacity="0.85"/>
+            <path d="M35 82 Q60 96 85 82" stroke="#E8A93B" stroke-width="4" fill="none" stroke-linecap="round"/>
+            <text x="60" y="108" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#FBF8F1" font-weight="bold">MMBHS</text>
+          </svg>
+        </div>
+        <div class="about-copy reveal">
+          <p class="eyebrow">About our school</p>
+          <h2>Rooted in the Mara. Reaching for the world.</h2>
+          <p>
+            Maasai Mara Boys High School has prepared young men for university, career and
+            community leadership for over three decades. Set at the edge of the world-famous
+            Mara ecosystem, our campus blends traditional discipline with modern facilities —
+            science laboratories, a digital library, and now, a full e-learning platform that
+            keeps every learner connected to their coursework.
+          </p>
+          <ul class="about-points">
+            <li><span class="point-icon" aria-hidden="true">✓</span>National curriculum plus digital literacy from Form 1</li>
+            <li><span class="point-icon" aria-hidden="true">✓</span>Boarding and day-scholar programmes</li>
+            <li><span class="point-icon" aria-hidden="true">✓</span>Guidance, counselling and mentorship built in</li>
+            <li><span class="point-icon" aria-hidden="true">✓</span>Consistently top-ranked in Narok County</li>
+          </ul>
+          <button type="button" class="btn btn-outline" id="about-more-btn">Read Our Full Story</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FEATURED SUBJECTS ============ -->
+    <section class="subjects" id="subjects">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Featured subjects</p>
+          <h2>Every subject, one click away</h2>
+          <p class="section-sub">Course material, video lessons and past papers for all core and elective subjects.</p>
+        </header>
+
+        <div class="card-grid subject-grid">
+          <article class="card subject-card reveal">
+            <div class="card-icon icon-blue" aria-hidden="true">Σ</div>
+            <h3>Mathematics</h3>
+            <p>Algebra, calculus and geometry with step-by-step video walkthroughs.</p>
+            <button type="button" class="card-link" data-subject="Mathematics">Explore subject →</button>
+          </article>
+          <article class="card subject-card reveal">
+            <div class="card-icon icon-green" aria-hidden="true">⚗</div>
+            <h3>Sciences</h3>
+            <p>Biology, Chemistry and Physics with virtual lab simulations.</p>
+            <button type="button" class="card-link" data-subject="Sciences">Explore subject →</button>
+          </article>
+          <article class="card subject-card reveal">
+            <div class="card-icon icon-gold" aria-hidden="true">✎</div>
+            <h3>Languages</h3>
+            <p>English and Kiswahili composition, grammar and set-book guides.</p>
+            <button type="button" class="card-link" data-subject="Languages">Explore subject →</button>
+          </article>
+          <article class="card subject-card reveal">
+            <div class="card-icon icon-blue" aria-hidden="true">🌍</div>
+            <h3>Humanities</h3>
+            <p>History, Geography and CRE with interactive timelines and maps.</p>
+            <button type="button" class="card-link" data-subject="Humanities">Explore subject →</button>
+          </article>
+          <article class="card subject-card reveal">
+            <div class="card-icon icon-green" aria-hidden="true">💻</div>
+            <h3>Computer Studies</h3>
+            <p>Programming basics, digital literacy and computer packages.</p>
+            <button type="button" class="card-link" data-subject="Computer Studies">Explore subject →</button>
+          </article>
+          <article class="card subject-card reveal">
+            <div class="card-icon icon-gold" aria-hidden="true">📈</div>
+            <h3>Business Studies</h3>
+            <p>Commerce, accounting basics and entrepreneurship projects.</p>
+            <button type="button" class="card-link" data-subject="Business Studies">Explore subject →</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LMS PREVIEW ============ -->
+    <section class="platform-section" id="lms">
+      <div class="container platform-inner">
+        <div class="platform-copy reveal">
+          <p class="eyebrow">Learning management system</p>
+          <h2>Every course, organised the way you actually study.</h2>
+          <p>
+            Browse enrolled courses, download lesson notes, watch recorded lessons and track
+            what's left to complete — all from a single, uncluttered dashboard.
+          </p>
+          <ul class="feature-list">
+            <li>Course notes and video lessons in one place</li>
+            <li>Offline-friendly downloads for low-bandwidth areas</li>
+            <li>Progress markers so nothing is missed</li>
+          </ul>
+          <button type="button" class="btn btn-gradient" id="lms-btn">Open Learning Portal</button>
+        </div>
+        <div class="platform-visual reveal">
+          <svg viewBox="0 0 480 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Preview of the learning management system showing course cards and lesson progress">
+            <rect width="480" height="320" rx="16" fill="#FBF8F1"/>
+            <rect x="0" y="0" width="480" height="44" rx="16" fill="#163A5F"/>
+            <rect x="0" y="28" width="480" height="16" fill="#163A5F"/>
+            <circle cx="26" cy="22" r="8" fill="#E8A93B"/>
+            <rect x="46" y="16" width="90" height="12" rx="6" fill="#FBF8F1"/>
+            <rect x="24" y="64" width="200" height="90" rx="10" fill="#FFFFFF" stroke="#E3DFD3"/>
+            <rect x="24" y="168" width="200" height="90" rx="10" fill="#FFFFFF" stroke="#E3DFD3"/>
+            <rect x="240" y="64" width="216" height="194" rx="10" fill="#FFFFFF" stroke="#E3DFD3"/>
+            <rect x="40" y="80" width="120" height="10" rx="5" fill="#1F7A4D"/>
+            <rect x="40" y="98" width="160" height="8" rx="4" fill="#D9D4C4"/>
+            <rect x="40" y="112" width="140" height="8" rx="4" fill="#D9D4C4"/>
+            <rect x="40" y="132" width="70" height="14" rx="7" fill="#E8A93B"/>
+            <rect x="40" y="184" width="120" height="10" rx="5" fill="#163A5F"/>
+            <rect x="40" y="202" width="160" height="8" rx="4" fill="#D9D4C4"/>
+            <rect x="40" y="216" width="140" height="8" rx="4" fill="#D9D4C4"/>
+            <rect x="40" y="236" width="70" height="14" rx="7" fill="#1F7A4D"/>
+            <rect x="256" y="82" width="184" height="10" rx="5" fill="#163A5F"/>
+            <rect x="256" y="102" width="184" height="60" rx="6" fill="#F1EEE3"/>
+            <rect x="256" y="172" width="90" height="8" rx="4" fill="#D9D4C4"/>
+            <rect x="256" y="188" width="184" height="8" rx="4" fill="#D9D4C4"/>
+            <rect x="256" y="204" width="184" height="8" rx="4" fill="#D9D4C4"/>
+            <rect x="256" y="228" width="100" height="16" rx="8" fill="#E8A93B"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ASSIGNMENT PORTAL PREVIEW ============ -->
+    <section class="platform-section alt" id="assignments">
+      <div class="container platform-inner reverse">
+        <div class="platform-visual reveal">
+          <svg viewBox="0 0 480 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Preview of the assignment portal showing submitted, pending and graded assignments">
+            <rect width="480" height="320" rx="16" fill="#FBF8F1"/>
+            <rect x="24" y="24" width="432" height="56" rx="10" fill="#163A5F"/>
+            <rect x="40" y="38" width="150" height="10" rx="5" fill="#E8A93B"/>
+            <rect x="40" y="56" width="220" height="8" rx="4" fill="#FBF8F1" opacity="0.7"/>
+            <rect x="24" y="96" width="432" height="60" rx="10" fill="#FFFFFF" stroke="#E3DFD3"/>
+            <rect x="24" y="164" width="432" height="60" rx="10" fill="#FFFFFF" stroke="#E3DFD3"/>
+            <rect x="24" y="232" width="432" height="60" rx="10" fill="#FFFFFF" stroke="#E3DFD3"/>
+            <circle cx="52" cy="126" r="12" fill="#1F7A4D"/>
+            <rect x="76" y="114" width="180" height="10" rx="5" fill="#163A5F"/>
+            <rect x="76" y="130" width="120" height="8" rx="4" fill="#D9D4C4"/>
+            <rect x="380" y="114" width="60" height="24" rx="12" fill="#1F7A4D"/>
+            <circle cx="52" cy="194" r="12" fill="#E8A93B"/>
+            <rect x="76" y="182" width="180" height="10" rx="5" fill="#163A5F"/>
+            <rect x="76" y="198" width="120" height="8" rx="4" fill="#D9D4C4"/>
+            <rect x="380" y="182" width="60" height="24" rx="12" fill="#E8A93B"/>
+            <circle cx="52" cy="262" r="12" fill="#C0392B"/>
+            <rect x="76" y="250" width="180" height="10" rx="5" fill="#163A5F"/>
+            <rect x="76" y="266" width="120" height="8" rx="4" fill="#D9D4C4"/>
+            <rect x="380" y="250" width="60" height="24" rx="12" fill="#C0392B"/>
+          </svg>
+        </div>
+        <div class="platform-copy reveal">
+          <p class="eyebrow">Assignment portal</p>
+          <h2>Submit work and get feedback without the queue.</h2>
+          <p>
+            Upload assignments before the deadline, see grading status update in real time,
+            and read teacher feedback the moment it's posted.
+          </p>
+          <ul class="feature-list">
+            <li>Clear deadlines with automatic reminders</li>
+            <li>Submission history for every subject</li>
+            <li>Direct teacher comments on graded work</li>
+          </ul>
+          <button type="button" class="btn btn-gradient" id="assignments-btn">Go to Assignments</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STUDENT DASHBOARD PREVIEW ============ -->
+    <section class="platform-section" id="dashboard">
+      <div class="container platform-inner">
+        <div class="platform-copy reveal">
+          <p class="eyebrow">Student dashboard</p>
+          <h2>See your whole term, at a glance.</h2>
+          <p>
+            Average grades, active courses and what's due this week — the dashboard keeps
+            every student and their parent informed without digging through paperwork.
+          </p>
+          <ul class="feature-list">
+            <li>Real-time grade averages by subject</li>
+            <li>A weekly view of upcoming deadlines</li>
+            <li>Shareable progress reports for parents</li>
+          </ul>
+          <button type="button" class="btn btn-gradient" id="dashboard-btn">View My Dashboard</button>
+        </div>
+        <div class="platform-visual reveal">
+          <svg viewBox="0 0 480 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Preview of the student dashboard with grade average, active courses and weekly deadlines">
+            <rect width="480" height="320" rx="16" fill="#FBF8F1"/>
+            <rect x="24" y="24" width="432" height="70" rx="10" fill="#1F7A4D"/>
+            <circle cx="60" cy="59" r="22" fill="#FBF8F1"/>
+            <rect x="94" y="44" width="140" height="10" rx="5" fill="#FBF8F1"/>
+            <rect x="94" y="62" width="100" height="8" rx="4" fill="#FBF8F1" opacity="0.7"/>
+            <rect x="24" y="106" width="136" height="90" rx="10" fill="#FFFFFF" stroke="#E3DFD3"/>
+            <rect x="172" y="106" width="136" height="90" rx="10" fill="#FFFFFF" stroke="#E3DFD3"/>
+            <rect x="320" y="106" width="136" height="90" rx="10" fill="#FFFFFF" stroke="#E3DFD3"/>
+            <text x="92" y="150" text-anchor="middle" font-family="Arial" font-size="22" fill="#163A5F" font-weight="bold">87%</text>
+            <text x="92" y="172" text-anchor="middle" font-family="Arial" font-size="9" fill="#7A7768">Average Grade</text>
+            <text x="240" y="150" text-anchor="middle" font-family="Arial" font-size="22" fill="#1F7A4D" font-weight="bold">12</text>
+            <text x="240" y="172" text-anchor="middle" font-family="Arial" font-size="9" fill="#7A7768">Courses Active</text>
+            <text x="388" y="150" text-anchor="middle" font-family="Arial" font-size="22" fill="#E8A93B" font-weight="bold">5</text>
+            <text x="388" y="172" text-anchor="middle" font-family="Arial" font-size="9" fill="#7A7768">Due This Week</text>
+            <rect x="24" y="212" width="432" height="80" rx="10" fill="#FFFFFF" stroke="#E3DFD3"/>
+            <rect x="40" y="228" width="140" height="10" rx="5" fill="#163A5F"/>
+            <rect x="40" y="252" width="400" height="14" rx="7" fill="#F1EEE3"/>
+            <rect x="40" y="252" width="280" height="14" rx="7" fill="#E8A93B"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TEACHERS ============ -->
+    <section class="teachers" id="teachers">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Meet the faculty</p>
+          <h2>Teachers who show up, online and in class</h2>
+          <p class="section-sub">Qualified, approachable, and available through the portal's messaging tools.</p>
+        </header>
+
+        <div class="card-grid teacher-grid">
+          <article class="card teacher-card reveal">
+            <svg class="teacher-photo" width="100" height="100" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Portrait placeholder for Mr. Ole Sankale">
+              <circle cx="50" cy="50" r="50" fill="#163A5F"/>
+              <circle cx="50" cy="40" r="18" fill="#FBF8F1" opacity="0.9"/>
+              <path d="M18 90 Q50 62 82 90 Z" fill="#FBF8F1" opacity="0.9"/>
+              <text x="50" y="97" text-anchor="middle" font-family="Arial" font-size="10" fill="#FBF8F1" font-weight="bold">Mr. O</text>
+            </svg>
+            <h3>Mr. J. Ole Sankale</h3>
+            <p class="teacher-role">Mathematics &amp; Physics</p>
+            <p>15 years guiding boys to top grades in the sciences.</p>
+            <button type="button" class="card-link" data-teacher="Ole Sankale">Message teacher →</button>
+          </article>
+          <article class="card teacher-card reveal">
+            <svg class="teacher-photo" width="100" height="100" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Portrait placeholder for Mrs. Naserian Koech">
+              <circle cx="50" cy="50" r="50" fill="#1F7A4D"/>
+              <circle cx="50" cy="40" r="18" fill="#FBF8F1" opacity="0.9"/>
+              <path d="M18 90 Q50 62 82 90 Z" fill="#FBF8F1" opacity="0.9"/>
+              <text x="50" y="97" text-anchor="middle" font-family="Arial" font-size="10" fill="#FBF8F1" font-weight="bold">Mrs. K</text>
+            </svg>
+            <h3>Mrs. N. Koech</h3>
+            <p class="teacher-role">English &amp; Literature</p>
+            <p>Passionate about composition and public speaking.</p>
+            <button type="button" class="card-link" data-teacher="Naserian Koech">Message teacher →</button>
+          </article>
+          <article class="card teacher-card reveal">
+            <svg class="teacher-photo" width="100" height="100" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Portrait placeholder for Mr. David Ntoiti">
+              <circle cx="50" cy="50" r="50" fill="#E8A93B"/>
+              <circle cx="50" cy="40" r="18" fill="#FBF8F1" opacity="0.9"/>
+              <path d="M18 90 Q50 62 82 90 Z" fill="#FBF8F1" opacity="0.9"/>
+              <text x="50" y="97" text-anchor="middle" font-family="Arial" font-size="10" fill="#FBF8F1" font-weight="bold">Mr. N</text>
+            </svg>
+            <h3>Mr. D. Ntoiti</h3>
+            <p class="teacher-role">Computer Studies</p>
+            <p>Leads the school's coding club and digital literacy drive.</p>
+            <button type="button" class="card-link" data-teacher="David Ntoiti">Message teacher →</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SCHOOL STATISTICS ============ -->
+    <section class="stats" id="stats">
+      <div class="container">
+        <header class="section-head reveal light">
+          <p class="eyebrow">By the numbers</p>
+          <h2>Results that speak for the Mara</h2>
+        </header>
+        <div class="stats-grid">
+          <div class="stat-item reveal">
+            <span class="stat-number" data-target="1240">0</span>
+            <span class="stat-label">Enrolled Students</span>
+          </div>
+          <div class="stat-item reveal">
+            <span class="stat-number" data-target="68">0</span>
+            <span class="stat-label">Teaching Staff</span>
+          </div>
+          <div class="stat-item reveal">
+            <span class="stat-number" data-target="96">0</span>
+            <span class="stat-label">% Mean Pass Rate</span>
+          </div>
+          <div class="stat-item reveal">
+            <span class="stat-number" data-target="34">0</span>
+            <span class="stat-label">Years of Excellence</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="testimonials" id="testimonials">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">What our community says</p>
+          <h2>Trusted by students, parents and alumni</h2>
+        </header>
+
+        <div class="card-grid testimonial-grid">
+          <blockquote class="card testimonial-card reveal">
+            <p>"The learning portal meant I never missed an assignment, even during the long
+            holidays back home in Kilgoris."</p>
+            <footer>
+              <svg width="48" height="48" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="">
+                <circle cx="50" cy="50" r="50" fill="#1F7A4D"/>
+                <circle cx="50" cy="40" r="18" fill="#FBF8F1" opacity="0.9"/>
+                <path d="M18 90 Q50 62 82 90 Z" fill="#FBF8F1" opacity="0.9"/>
+                <text x="50" y="97" text-anchor="middle" font-family="Arial" font-size="10" fill="#FBF8F1" font-weight="bold">J.M.</text>
+              </svg>
+              <div>
+                <cite>James M.</cite>
+                <span>Class of 2023, now at University of Nairobi</span>
+              </div>
+            </footer>
+          </blockquote>
+          <blockquote class="card testimonial-card reveal">
+            <p>"As a parent, the progress dashboard gives me real visibility into my son's
+            term — no more waiting for the report card."</p>
+            <footer>
+              <svg width="48" height="48" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="">
+                <circle cx="50" cy="50" r="50" fill="#E8A93B"/>
+                <circle cx="50" cy="40" r="18" fill="#FBF8F1" opacity="0.9"/>
+                <path d="M18 90 Q50 62 82 90 Z" fill="#FBF8F1" opacity="0.9"/>
+                <text x="50" y="97" text-anchor="middle" font-family="Arial" font-size="10" fill="#FBF8F1" font-weight="bold">P.S.</text>
+              </svg>
+              <div>
+                <cite>Mrs. P. Sironka</cite>
+                <span>Parent, Form 3</span>
+              </div>
+            </footer>
+          </blockquote>
+          <blockquote class="card testimonial-card reveal">
+            <p>"Teachers actually reply on the portal. Getting feedback on my essays the
+            same week changed how I revised."</p>
+            <footer>
+              <svg width="48" height="48" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="">
+                <circle cx="50" cy="50" r="50" fill="#163A5F"/>
+                <circle cx="50" cy="40" r="18" fill="#FBF8F1" opacity="0.9"/>
+                <path d="M18 90 Q50 62 82 90 Z" fill="#FBF8F1" opacity="0.9"/>
+                <text x="50" y="97" text-anchor="middle" font-family="Arial" font-size="10" fill="#FBF8F1" font-weight="bold">D.K.</text>
+              </svg>
+              <div>
+                <cite>Daniel K.</cite>
+                <span>Class of 2022, now at Egerton University</span>
+              </div>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ANNOUNCEMENTS ============ -->
+    <section class="announcements" id="announcements">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Latest announcements</p>
+          <h2>What's happening at Maasai Mara Boys</h2>
+        </header>
+
+        <div class="card-grid announcement-grid">
+          <article class="card announcement-card reveal">
+            <time datetime="2026-07-20" class="announcement-date">20 Jul 2026</time>
+            <h3>Term 3 Opening Date Confirmed</h3>
+            <p>All boarders are expected to report by 2:00 PM on the opening day. Bus routes are listed on the portal.</p>
+            <button type="button" class="card-link" data-announcement="term-3-opening">Read more →</button>
+          </article>
+          <article class="card announcement-card reveal">
+            <time datetime="2026-07-14" class="announcement-date">14 Jul 2026</time>
+            <h3>Regional Science Fair Winners</h3>
+            <p>Congratulations to the Form 4 Chemistry group for placing first at the Narok County Science Fair.</p>
+            <button type="button" class="card-link" data-announcement="science-fair">Read more →</button>
+          </article>
+          <article class="card announcement-card reveal">
+            <time datetime="2026-07-05" class="announcement-date">05 Jul 2026</time>
+            <h3>New Computer Lab Now Open</h3>
+            <p>Thirty new workstations are available for Computer Studies and digital literacy lessons.</p>
+            <button type="button" class="card-link" data-announcement="computer-lab">Read more →</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact">
+      <div class="container contact-inner">
+        <div class="contact-info reveal">
+          <p class="eyebrow">Get in touch</p>
+          <h2>We'd love to hear from you</h2>
+          <p>Questions about admissions, the portal, or a visit to campus? Reach the school office directly.</p>
+          <ul class="contact-details">
+            <li><strong>Address:</strong> P.O. Box 245, Narok, Kenya</li>
+            <li><strong>Phone:</strong> +254 700 000 000</li>
+            <li><strong>Email:</strong> info@maasaimaraboys.ac.ke</li>
+            <li><strong>Office hours:</strong> Mon–Fri, 8:00 AM – 4:30 PM</li>
+          </ul>
+        </div>
+
+        <form class="contact-form reveal" id="contact-form" novalidate>
+          <h3 class="visually-hidden">Contact form</h3>
+          <div class="form-row">
+            <label for="contact-name">Full name</label>
+            <input type="text" id="contact-name" name="name" autocomplete="name" required>
+          </div>
+          <div class="form-row">
+            <label for="contact-email">Email address</label>
+            <input type="email" id="contact-email" name="email" autocomplete="email" required>
+          </div>
+          <div class="form-row">
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" name="message" rows="4" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-gradient btn-block">Send Message</button>
+          <p class="form-status" id="contact-form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ NEWSLETTER ============ -->
+    <section class="newsletter">
+      <div class="container newsletter-inner reveal">
+        <div>
+          <h2>Stay in the loop</h2>
+          <p>Get term dates, results announcements and portal updates straight to your inbox.</p>
+        </div>
+        <form class="newsletter-form" id="newsletter-form" novalidate>
+          <label for="newsletter-email" class="visually-hidden">Email address</label>
+          <input type="email" id="newsletter-email" name="newsletter-email" placeholder="you@example.com" autocomplete="email" required>
+          <button type="submit" class="btn btn-gradient">Subscribe</button>
+        </form>
+        <p class="form-status" id="newsletter-status" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <svg width="56" height="56" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Maasai Mara Boys High School crest">
+          <defs>
+            <linearGradient id="logoGrad-footer" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#163A5F"/>
+              <stop offset="100%" stop-color="#1F7A4D"/>
+            </linearGradient>
+          </defs>
+          <circle cx="60" cy="60" r="56" fill="url(#logoGrad-footer)" stroke="#E8A93B" stroke-width="4"/>
+          <path d="M60 26 L74 50 H46 Z" fill="#E8A93B"/>
+          <rect x="30" y="55" width="60" height="8" fill="#FBF8F1"/>
+          <rect x="30" y="67" width="60" height="8" fill="#FBF8F1" opacity="0.85"/>
+          <path d="M35 82 Q60 96 85 82" stroke="#E8A93B" stroke-width="4" fill="none" stroke-linecap="round"/>
+          <text x="60" y="108" text-anchor="middle" font-family="Georgia, serif" font-size="9" fill="#FBF8F1" font-weight="bold">MMBHS</text>
+        </svg>
+        <p>Maasai Mara Boys High School<br>Excellence on the plains of the Mara.</p>
+      </div>
+
+      <div class="footer-links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#subjects">Subjects</a></li>
+          <li><a href="#lms">Learning Portal</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h3>Portal</h3>
+        <ul>
+          <li><button type="button" class="link-button" id="footer-login-btn">Student Login</button></li>
+          <li><button type="button" class="link-button" id="footer-teacher-btn">Teacher Login</button></li>
+          <li><button type="button" class="link-button" id="footer-parent-btn">Parent Login</button></li>
+        </ul>
+      </div>
+
+      <div class="footer-social">
+        <h3>Follow Us</h3>
+        <div class="social-icons">
+          <button type="button" class="social-btn" aria-label="Visit our Facebook page" data-social="facebook">f</button>
+          <button type="button" class="social-btn" aria-label="Visit our X (Twitter) page" data-social="twitter">𝕏</button>
+          <button type="button" class="social-btn" aria-label="Visit our Instagram page" data-social="instagram">◎</button>
+          <button type="button" class="social-btn" aria-label="Visit our YouTube channel" data-social="youtube">▶</button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span id="current-year"></span> Maasai Mara Boys High School. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">↑</button>
+
+  <!-- ============ SCRIPT (inline — no external js file) ============ -->
+  <script>
+  (function () {
+    "use strict";
+
+    /* ---------- Utility helpers ---------- */
+    function qs(selector, scope) {
+      return (scope || document).querySelector(selector);
+    }
+    function qsa(selector, scope) {
+      return Array.prototype.slice.call((scope || document).querySelectorAll(selector));
+    }
+    function on(el, evt, handler) {
+      if (el) el.addEventListener(evt, handler);
+    }
+
+    /* ---------- Sticky header shadow-on-scroll ---------- */
+    var header = qs("#site-header");
+    function handleHeaderScroll() {
+      if (!header) return;
+      if (window.scrollY > 8) {
+        header.classList.add("scrolled");
+      } else {
+        header.classList.remove("scrolled");
+      }
+    }
+    on(window, "scroll", handleHeaderScroll);
+    handleHeaderScroll();
+
+    /* ---------- Mobile navigation drawer ---------- */
+    var hamburger = qs("#hamburger");
+    var mobileMenu = qs("#mobile-menu");
+
+    function toggleMobileMenu() {
+      var isOpen = mobileMenu.classList.toggle("open");
+      hamburger.classList.toggle("open", isOpen);
+      hamburger.setAttribute("aria-expanded", String(isOpen));
+    }
+
+    on(hamburger, "click", toggleMobileMenu);
+
+    qsa("a", mobileMenu).forEach(function (link) {
+      on(link, "click", function () {
+        mobileMenu.classList.remove("open");
+        hamburger.classList.remove("open");
+        hamburger.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    /* ---------- Smooth-scroll for in-page links ---------- */
+    qsa('a[href^="#"]').forEach(function (link) {
+      on(link, "click", function (event) {
+        var targetId = link.getAttribute("href");
+        if (targetId.length <= 1) return;
+        var target = qs(targetId);
+        if (!target) return;
+        event.preventDefault();
+        var headerHeight = header ? header.offsetHeight : 0;
+        var top = target.getBoundingClientRect().top + window.pageYOffset - headerHeight - 12;
+        window.scrollTo({ top: top, behavior: "smooth" });
+      });
+    });
+
+    /* ---------- Scroll-reveal animations ---------- */
+    var revealEls = qsa(".reveal");
+    if ("IntersectionObserver" in window && revealEls.length) {
+      var revealObserver = new IntersectionObserver(
+        function (entries, observer) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("in-view");
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.15, rootMargin: "0px 0px -40px 0px" }
+      );
+      revealEls.forEach(function (el) {
+        revealObserver.observe(el);
+      });
+    } else {
+      revealEls.forEach(function (el) {
+        el.classList.add("in-view");
+      });
+    }
+
+    /* ---------- Animated statistic counters ---------- */
+    var statNumbers = qsa(".stat-number");
+
+    function animateCount(el) {
+      var target = parseInt(el.getAttribute("data-target"), 10) || 0;
+      var duration = 1400;
+      var startTime = null;
+
+      function step(timestamp) {
+        if (startTime === null) startTime = timestamp;
+        var progress = Math.min((timestamp - startTime) / duration, 1);
+        var eased = 1 - Math.pow(1 - progress, 3);
+        el.textContent = Math.floor(eased * target).toLocaleString();
+        if (progress < 1) {
+          window.requestAnimationFrame(step);
+        } else {
+          el.textContent = target.toLocaleString();
+        }
+      }
+      window.requestAnimationFrame(step);
+    }
+
+    if ("IntersectionObserver" in window && statNumbers.length) {
+      var statObserver = new IntersectionObserver(
+        function (entries, observer) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              animateCount(entry.target);
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.5 }
+      );
+      statNumbers.forEach(function (el) {
+        statObserver.observe(el);
+      });
+    } else {
+      statNumbers.forEach(animateCount);
+    }
+
+    /* ---------- Back-to-top button ---------- */
+    var backToTop = qs("#back-to-top");
+    function toggleBackToTop() {
+      if (!backToTop) return;
+      if (window.scrollY > 480) {
+        backToTop.classList.add("visible");
+      } else {
+        backToTop.classList.remove("visible");
+      }
+    }
+    on(window, "scroll", toggleBackToTop);
+    toggleBackToTop();
+
+    on(backToTop, "click", function () {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    /* ---------- Contact form handling ---------- */
+    var contactForm = qs("#contact-form");
+    var contactStatus = qs("#contact-form-status");
+
+    on(contactForm, "submit", function (event) {
+      event.preventDefault();
+
+      var name = qs("#contact-name").value.trim();
+      var email = qs("#contact-email").value.trim();
+      var message = qs("#contact-message").value.trim();
+
+      if (!name || !email || !message) {
+        contactStatus.textContent = "Please fill in every field before sending.";
+        contactStatus.style.color = "#C0392B";
+        return;
+      }
+
+      console.log("Contact form submitted:", { name: name, email: email, message: message });
+
+      contactStatus.textContent = "Thank you, " + name.split(" ")[0] + "! Your message has been received.";
+      contactStatus.style.color = "";
+      contactForm.reset();
+    });
+
+    /* ---------- Newsletter form handling ---------- */
+    var newsletterForm = qs("#newsletter-form");
+    var newsletterStatus = qs("#newsletter-status");
+
+    on(newsletterForm, "submit", function (event) {
+      event.preventDefault();
+      var emailField = qs("#newsletter-email");
+      var email = emailField.value.trim();
+
+      if (!email || !email.includes("@")) {
+        newsletterStatus.textContent = "Please enter a valid email address.";
+        return;
+      }
+
+      console.log("Newsletter subscription:", email);
+
+      newsletterStatus.textContent = "You're subscribed! Watch your inbox for updates.";
+      newsletterForm.reset();
+    });
+
+    /* ---------- Button placeholders ---------- */
+    function placeholderAction(label) {
+      return function () {
+        console.log("[Maasai Mara Boys HS] Action triggered:", label);
+        alert(label);
+      };
+    }
+
+    on(qs("#login-btn"), "click", placeholderAction("Opening student login…"));
+    on(qs("#login-btn-mobile"), "click", placeholderAction("Opening student login…"));
+    on(qs("#apply-btn"), "click", placeholderAction("Opening the admissions application…"));
+    on(qs("#apply-btn-mobile"), "click", placeholderAction("Opening the admissions application…"));
+    on(qs("#hero-portal-btn"), "click", placeholderAction("Taking you to the learning portal…"));
+    on(qs("#hero-tour-btn"), "click", placeholderAction("Starting the campus tour…"));
+    on(qs("#about-more-btn"), "click", placeholderAction("Loading our full school story…"));
+    on(qs("#lms-btn"), "click", placeholderAction("Opening the Learning Management System…"));
+    on(qs("#assignments-btn"), "click", placeholderAction("Opening the assignment portal…"));
+    on(qs("#dashboard-btn"), "click", placeholderAction("Loading your student dashboard…"));
+    on(qs("#footer-login-btn"), "click", placeholderAction("Opening student login…"));
+    on(qs("#footer-teacher-btn"), "click", placeholderAction("Opening teacher login…"));
+    on(qs("#footer-parent-btn"), "click", placeholderAction("Opening parent login…"));
+
+    qsa(".card-link[data-subject]").forEach(function (btn) {
+      on(btn, "click", placeholderAction("Exploring subject: " + btn.getAttribute("data-subject")));
+    });
+    qsa(".card-link[data-teacher]").forEach(function (btn) {
+      on(btn, "click", placeholderAction("Messaging teacher: " + btn.getAttribute("data-teacher")));
+    });
+    qsa(".card-link[data-announcement]").forEach(function (btn) {
+      on(btn, "click", placeholderAction("Opening announcement: " + btn.getAttribute("data-announcement")));
+    });
+    qsa(".social-btn").forEach(function (btn) {
+      on(btn, "click", placeholderAction("Opening " + btn.getAttribute("data-social") + " page…"));
+    });
+
+    /* ---------- Footer current year ---------- */
+    var yearEl = qs("#current-year");
+    if (yearEl) {
+      yearEl.textContent = String(new Date().getFullYear());
+    }
+  })();
+  </script>
+</body>
+</html>
